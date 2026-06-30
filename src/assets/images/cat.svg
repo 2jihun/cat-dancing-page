@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <!-- 꼬리 -->
+  <path d="M140 180 Q180 160 175 130 Q170 110 155 120" stroke="#c084fc" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <!-- 몸통 -->
+  <ellipse cx="100" cy="160" rx="55" ry="45" fill="#c084fc"/>
+
+  <!-- 배 -->
+  <ellipse cx="100" cy="165" rx="30" ry="28" fill="#f3e8ff"/>
+
+  <!-- 목 -->
+  <rect x="82" y="108" width="36" height="20" rx="10" fill="#c084fc"/>
+
+  <!-- 머리 -->
+  <ellipse cx="100" cy="95" rx="45" ry="40" fill="#c084fc"/>
+
+  <!-- 왼쪽 귀 (바깥) -->
+  <polygon points="62,65 50,30 82,58" fill="#c084fc"/>
+  <!-- 왼쪽 귀 (안) -->
+  <polygon points="65,62 56,38 80,58" fill="#ff6b9d"/>
+
+  <!-- 오른쪽 귀 (바깥) -->
+  <polygon points="138,65 150,30 118,58" fill="#c084fc"/>
+  <!-- 오른쪽 귀 (안) -->
+  <polygon points="135,62 144,38 120,58" fill="#ff6b9d"/>
+
+  <!-- 얼굴 흰 부분 -->
+  <ellipse cx="100" cy="100" rx="30" ry="26" fill="#f3e8ff"/>
+
+  <!-- 왼쪽 눈 -->
+  <ellipse cx="85" cy="90" rx="8" ry="9" fill="#1a0f2e"/>
+  <ellipse cx="87" cy="88" rx="3" ry="3" fill="white"/>
+  <circle cx="85" cy="90" r="5" fill="#7c3aed"/>
+  <circle cx="87" cy="88" r="2" fill="white"/>
+
+  <!-- 오른쪽 눈 -->
+  <ellipse cx="115" cy="90" rx="8" ry="9" fill="#1a0f2e"/>
+  <ellipse cx="117" cy="88" rx="3" ry="3" fill="white"/>
+  <circle cx="115" cy="90" r="5" fill="#7c3aed"/>
+  <circle cx="117" cy="88" r="2" fill="white"/>
+
+  <!-- 코 -->
+  <polygon points="100,103 96,108 104,108" fill="#ff6b9d"/>
+
+  <!-- 입 -->
+  <path d="M96,108 Q100,114 104,108" stroke="#ff6b9d" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- 왼쪽 수염 -->
+  <line x1="70" y1="105" x2="93" y2="108" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="68" y1="110" x2="93" y2="110" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="70" y1="115" x2="93" y2="112" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- 오른쪽 수염 -->
+  <line x1="130" y1="105" x2="107" y2="108" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="132" y1="110" x2="107" y2="110" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="130" y1="115" x2="107" y2="112" stroke="#a78bca" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- 왼쪽 앞발 -->
+  <ellipse cx="72" cy="200" rx="16" ry="12" fill="#c084fc"/>
+  <ellipse cx="72" cy="200" rx="10" ry="7" fill="#f3e8ff"/>
+
+  <!-- 오른쪽 앞발 -->
+  <ellipse cx="128" cy="200" rx="16" ry="12" fill="#c084fc"/>
+  <ellipse cx="128" cy="200" rx="10" ry="7" fill="#f3e8ff"/>
+
+  <!-- 왼쪽 팔 -->
+  <ellipse cx="55" cy="160" rx="14" ry="28" fill="#c084fc" transform="rotate(-20 55 160)"/>
+
+  <!-- 오른쪽 팔 -->
+  <ellipse cx="145" cy="160" rx="14" ry="28" fill="#c084fc" transform="rotate(20 145 160)"/>
+
+  <!-- 볼 빨개짐 -->
+  <ellipse cx="76" cy="102" rx="10" ry="7" fill="#ff6b9d" opacity="0.4"/>
+  <ellipse cx="124" cy="102" rx="10" ry="7" fill="#ff6b9d" opacity="0.4"/>
+
+  <!-- 목걸이 -->
+  <path d="M82,122 Q100,130 118,122" stroke="#fbbf24" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <circle cx="100" cy="128" r="5" fill="#fbbf24"/>
+</svg>
